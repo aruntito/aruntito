@@ -22,6 +22,8 @@ def get_json(url):
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
 
+# Include every repository owned by the authenticated account, including
+# private, public, forked, and archived repositories.
 repos = []
 page = 1
 while True:
@@ -36,47 +38,56 @@ while True:
 
 totals = defaultdict(int)
 for repo in repos:
-    if repo.get("fork") or repo.get("archived"):
-        continue
     for language, byte_count in get_json(repo["languages_url"]).items():
         totals[language] += byte_count
 
-total_bytes = sum(totals.values())
+ranked = sorted(
+    ((language, count) for language, count in totals.items() if count > 0),
+    key=lambda item: (-item[1], item[0].lower()),
+)
+total_bytes = sum(count for _, count in ranked)
 if not total_bytes:
     raise SystemExit("No language data returned; refusing to overwrite the existing card.")
 
-ranked = sorted(totals.items(), key=lambda item: item[1], reverse=True)
-top = ranked[:5]
-other_bytes = sum(count for _, count in ranked[5:])
-items = top + ([("Other", other_bytes)] if other_bytes else [])
-
-# Locked visual design: slim bar, compact labels, muted palette, no card background.
-palette = ["#3977B8", "#D6B94C", "#4D8A83", "#8176B5", "#C87958", "#9AA1AA"]
+# A distinct entry for every detected language. No aggregated "Other" bucket.
+palette = [
+    "#3977B8", "#D6B94C", "#4D8A83", "#8176B5", "#C87958",
+    "#9AA1AA", "#5B9A70", "#C06C84", "#6B83C2", "#B08A4A",
+    "#4F9D9A", "#A16BB5",
+]
 bar_x, bar_y, bar_w, bar_h = 12, 12, 656, 8
 segments = []
 x = bar_x
-for index, (language, count) in enumerate(items):
+for index, (language, count) in enumerate(ranked):
     segment_width = bar_w * count / total_bytes
+    color = palette[index % len(palette)]
     segments.append(
-        f'<rect x="{x:.2f}" y="{bar_y}" width="{segment_width:.2f}" height="{bar_h}" fill="{palette[index]}"/>'
+        f'<rect x="{x:.2f}" y="{bar_y}" width="{segment_width:.2f}" '
+        f'height="{bar_h}" fill="{color}"/>'
     )
     x += segment_width
 
+columns = 3
+row_height = 30
+legend_top = 52
+rows = (len(ranked) + columns - 1) // columns
+height = max(62, legend_top + rows * row_height - 12)
 legend = []
-for index, (language, count) in enumerate(items):
-    col = index % 3
-    row = index // 3
+for index, (language, count) in enumerate(ranked):
+    col = index % columns
+    row = index // columns
     lx = 12 + col * 220
-    ly = 52 + row * 30
+    ly = legend_top + row * row_height
     pct = count / total_bytes * 100
+    color = palette[index % len(palette)]
     legend.append(
-        f'<circle cx="{lx + 4}" cy="{ly - 5}" r="3.5" fill="{palette[index]}"/>'
+        f'<circle cx="{lx + 4}" cy="{ly - 5}" r="3.5" fill="{color}"/>'
         f'<text x="{lx + 14}" y="{ly}" class="label">{escape(language)} '
         f'<tspan class="percentage">{pct:.1f}%</tspan></text>'
     )
 
-svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="86" viewBox="0 0 680 86" role="img" aria-labelledby="title">
-<title id="title">Most used languages across public and private repositories</title>
+svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" viewBox="0 0 680 {height}" role="img" aria-labelledby="title">
+<title id="title">All programming languages across owned public and private repositories, ranked by code volume</title>
 <style>
   .label {{ font: 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }}
   .percentage {{ fill: #777D86; }}
@@ -95,4 +106,4 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="86" viewBo
 
 Path("assets").mkdir(exist_ok=True)
 Path("assets/language-summary.svg").write_text(svg, encoding="utf-8")
-print(f"Updated locked language summary from {len(repos)} accessible owned repositories.")
+print(f"Updated all {len(ranked)} detected languages across {len(repos)} owned repositories.")
