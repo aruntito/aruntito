@@ -79,11 +79,12 @@ for index, (language, count) in enumerate(ranked):
     lx = 12 + col * 220
     ly = legend_top + row * row_height
     pct = count / total_bytes * 100
+    pct_label = f"{pct:.1f}%" if pct >= 0.1 else "<0.1%"
     color = palette[index % len(palette)]
     legend.append(
         f'<circle cx="{lx + 4}" cy="{ly - 5}" r="3.5" fill="{color}"/>'
         f'<text x="{lx + 14}" y="{ly}" class="label">{escape(language)} '
-        f'<tspan class="percentage">{pct:.1f}%</tspan></text>'
+        f'<tspan class="percentage">{pct_label}</tspan></text>'
     )
 
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" viewBox="0 0 680 {height}" role="img" aria-labelledby="title">
