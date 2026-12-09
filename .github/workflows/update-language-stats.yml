@@ -9,7 +9,7 @@ on:
       - "scripts/update_language_stats.py"
       - ".github/workflows/update-language-stats.yml"
   schedule:
-    - cron: "17 */12 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
