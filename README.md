@@ -73,3 +73,14 @@ A food and beverage venture.
 *Thoughtfully made. Purposefully built.*
 
 </div>
+
+---
+
+## Crunchbase
+
+- [Arun Tito — Founder profile](https://www.crunchbase.com/person/arun-dharavath)
+- [TITORA](https://www.crunchbase.com/organization/titora)
+- [SMMly](https://www.crunchbase.com/organization/smmly)
+- [KARADAVI](https://www.crunchbase.com/organization/karadavi)
+- [DOOB](https://www.crunchbase.com/organization/doob)
+- [SMXM](https://www.crunchbase.com/organization/smxm)
