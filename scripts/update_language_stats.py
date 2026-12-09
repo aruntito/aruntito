@@ -4,6 +4,7 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 from html import escape
+from decimal import Decimal
 
 TOKEN = os.environ.get("GH_STATS_TOKEN")
 if not TOKEN:
@@ -79,7 +80,10 @@ for index, (language, count) in enumerate(ranked):
     lx = 12 + col * 220
     ly = legend_top + row * row_height
     pct = count / total_bytes * 100
-    pct_label = f"{pct:.1f}%" if pct >= 0.1 else "<0.1%"
+    pct_text = format(Decimal(f"{pct:.3g}"), "f")
+    if "." in pct_text:
+        pct_text = pct_text.rstrip("0").rstrip(".")
+    pct_label = f"{pct_text}%"
     color = palette[index % len(palette)]
     legend.append(
         f'<circle cx="{lx + 4}" cy="{ly - 5}" r="3.5" fill="{color}"/>'
