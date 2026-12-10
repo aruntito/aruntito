@@ -48,7 +48,9 @@ A food and beverage venture.
 
 ## Most used languages
 
-HTML · JavaScript · PHP · TypeScript · Python · Other (4.6%)
+<p align="center">
+  <img src="./assets/language-summary.svg" width="100%" alt="Most used languages: HTML, JavaScript, PHP, TypeScript, Python, and Other" />
+</p>
 
 ---
 
