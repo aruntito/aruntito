@@ -48,9 +48,7 @@ A food and beverage venture.
 
 ## Most used languages
 
-<p align="center">
-  <img src="./assets/language-summary.svg" width="100%" alt="All programming languages across owned public and private repositories, ranked by usage" />
-</p>
+HTML · JavaScript · PHP · TypeScript · Python · Other (4.6%)
 
 ---
 
