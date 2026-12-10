@@ -23,8 +23,8 @@ def get_json(url):
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
 
-# Include every repository owned by the authenticated account, including
-# private, public, forked, and archived repositories.
+# Include owned repositories (private, public, forked, and archived), except
+# aruntito/demo, which is intentionally excluded from the profile chart.
 repos = []
 page = 1
 while True:
@@ -39,6 +39,10 @@ while True:
 
 totals = defaultdict(int)
 for repo in repos:
+    # Keep the profile language chart representative of active product work;
+    # the experimental/demo repository is intentionally excluded.
+    if repo.get("full_name", "").lower() == "aruntito/demo":
+        continue
     for language, byte_count in get_json(repo["languages_url"]).items():
         totals[language] += byte_count
 
