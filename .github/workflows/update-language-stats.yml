@@ -35,6 +35,10 @@ jobs:
       - name: Commit updated language summary
         run: |
           if [[ -n "$(git status --porcelain assets/language-summary.svg)" ]]; then
+            cp assets/language-summary.svg /tmp/language-summary.svg
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/language-summary.svg assets/language-summary.svg
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add assets/language-summary.svg
