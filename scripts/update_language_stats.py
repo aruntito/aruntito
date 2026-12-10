@@ -62,8 +62,8 @@ for index, (language, pct_label, _, color) in enumerate(entries):
     col, row = index % 3, index // 3
     lx, ly = 12 + col * 220, 78 + row * 30
     legend.append(
-        f'<circle cx="{lx + 4}" cy="{ly - 5}" r="3.5" fill="{color}"/>'
-        f'<text x="{lx + 14}" y="{ly}" class="label">{language} '
+        f'<circle cx="{lx + 30}" cy="{ly - 5}" r="3.5" fill="{color}"/>'
+        f'<text x="{lx + 110}" y="{ly}" text-anchor="middle" class="label">{language} '
         f'<tspan class="percentage">{pct_label}</tspan></text>'
     )
 
