@@ -59,17 +59,14 @@ for _, _, percentage, color in entries:
 
 legend = []
 for index, (language, pct_label, _, color) in enumerate(entries):
-    col, row = index % 2, index // 2
-    center_x = 170 + col * 340
-    dot_x = center_x - 125
-    ly = 80 + row * 32
+    ly = 82 + index * 32
     legend.append(
-        f'<circle cx="{dot_x}" cy="{ly - 6}" r="4" fill="{color}"/>'
-        f'<text x="{dot_x + 14}" y="{ly}" class="label">{language} '
+        f'<circle cx="24" cy="{ly - 6}" r="4" fill="{color}"/>'
+        f'<text x="40" y="{ly}" class="label">{language} '
         f'<tspan class="percentage">{pct_label}</tspan></text>'
     )
 
-height = 166
+height = 254
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" viewBox="0 0 680 {height}" role="img" aria-labelledby="title">
 <title id="title">Original language summary across {repo_count} owned repositories</title>
 <style>
