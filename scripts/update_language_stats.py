@@ -20,8 +20,8 @@ def get_json(url):
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
 
-# Count all repositories owned by the authenticated account, excluding the
-# experimental demo repository from the profile's repository total.
+# Count every repository owned by the authenticated account, including demo.
+# Pagination ensures newly created repositories are included automatically.
 repos = []
 page = 1
 while True:
@@ -34,10 +34,7 @@ while True:
         break
     page += 1
 
-repo_count = sum(
-    1 for repo in repos
-    if repo.get("full_name", "").lower() != "aruntito/demo"
-)
+repo_count = len(repos)
 
 # Keep the restored original six-category language summary intact.
 entries = [
