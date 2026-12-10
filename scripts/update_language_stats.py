@@ -65,7 +65,7 @@ for index, (language, pct_label, _, color) in enumerate(entries):
     ly = 80 + row * 32
     legend.append(
         f'<circle cx="{dot_x}" cy="{ly - 6}" r="4" fill="{color}"/>'
-        f'<text x="{center_x}" y="{ly}" text-anchor="middle" class="label">{language} '
+        f'<text x="{dot_x + 14}" y="{ly}" class="label">{language} '
         f'<tspan class="percentage">{pct_label}</tspan></text>'
     )
 
