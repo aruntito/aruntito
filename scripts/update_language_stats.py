@@ -51,10 +51,12 @@ ranked = sorted(
     key=lambda item: (-item[1], item[0].lower()),
 )
 total_bytes = sum(count for _, count in ranked)
+# Show only the five leading languages; do not display an "Other" category.
+ranked = ranked[:5]
 if not total_bytes:
     raise SystemExit("No language data returned; refusing to overwrite the existing card.")
 
-# A distinct entry for every detected language. No aggregated "Other" bucket.
+# Display the five leading languages only; no aggregated "Other" bucket.
 palette = [
     "#3977B8", "#D6B94C", "#4D8A83", "#8176B5", "#C87958",
     "#9AA1AA", "#5B9A70", "#C06C84", "#6B83C2", "#B08A4A",
