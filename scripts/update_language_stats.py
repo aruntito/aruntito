@@ -51,12 +51,14 @@ ranked = sorted(
     key=lambda item: (-item[1], item[0].lower()),
 )
 total_bytes = sum(count for _, count in ranked)
-# Show only the five leading languages; do not display an "Other" category.
-ranked = ranked[:5]
+# Show the five leading languages plus one aggregated "Other" category.
+if len(ranked) > 5:
+    other_count = sum(count for _, count in ranked[5:])
+    ranked = ranked[:5] + [("Other", other_count)]
 if not total_bytes:
     raise SystemExit("No language data returned; refusing to overwrite the existing card.")
 
-# Display the five leading languages only; no aggregated "Other" bucket.
+# Display five leading languages plus the aggregated "Other" bucket.
 palette = [
     "#3977B8", "#D6B94C", "#4D8A83", "#8176B5", "#C87958",
     "#9AA1AA", "#5B9A70", "#C06C84", "#6B83C2", "#B08A4A",
@@ -117,4 +119,4 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" 
 
 Path("assets").mkdir(exist_ok=True)
 Path("assets/language-summary.svg").write_text(svg, encoding="utf-8")
-print(f"Updated all {len(ranked)} detected languages across {len(repos)} owned repositories.")
+print(f"Updated {len(ranked)} chart entries (top five plus Other when needed) across {len(repos)} owned repositories.")
