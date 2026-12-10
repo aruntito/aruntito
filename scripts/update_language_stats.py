@@ -71,8 +71,8 @@ height = 126
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" viewBox="0 0 680 {height}" role="img" aria-labelledby="title">
 <title id="title">Original language summary across {repo_count} owned repositories</title>
 <style>
-  .count {{ font: 600 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }}
-  .label {{ font: 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }}
+  .count {{ font: 600 20px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }}
+  .label {{ font: 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }}
   .percentage {{ fill: #777D86; }}
   @media (prefers-color-scheme: dark) {{
     .count, .label {{ fill: #D0D4DA; }}
