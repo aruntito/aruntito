@@ -2,51 +2,43 @@
   <img src="assets/at-banner.png" width="100%" alt="Arun Tito — Entrepreneurship, built through technology. Build, Launch, Grow." />
 </p>
 
-<div align="center">
+# Arun Dharavath
 
-Building independent ventures across software, AI, and digital business. Focused on turning ambitious ideas into well-crafted products and enduring businesses.
+**Founder & CEO, [TITORA](https://www.crunchbase.com/organization/titora)** · India
 
-</div>
-
----
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/compass.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/compass.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> Approach
+Building independent ventures across software, AI, and digital business. I bring product thinking, engineering, and business execution together to turn ambitious ideas into well-crafted products and enduring businesses.
 
 **Ideas into products. Products into businesses.**
 
-I bring together product thinking, engineering, and business execution to build ventures from the ground up.
+---
 
-From software and AI to digital platforms, I focus on creating products that are useful, intuitive, and built to scale.
+## Ventures
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/layers.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/layers.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> Ventures
+TITORA is the home for my ventures. Most product code is developed in private repositories; the public repositories here are research, architecture, and experiments.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> <a href="https://github.com/aruntito/doob-v2">DOOB</a>
+| Venture | What it is | |
+| --- | --- | --- |
+| **[TITORA](https://github.com/aruntito/titora)** | The umbrella for my business and technology ventures | [Crunchbase](https://www.crunchbase.com/organization/titora) |
+| **DOOB** | Growth intelligence for creators | [Crunchbase](https://www.crunchbase.com/organization/doob) |
+| **KARADAVI** | Machine trust, semantic authority, and perception infrastructure | [Public research](https://github.com/aruntito/enterkaradavi) · [Crunchbase](https://www.crunchbase.com/organization/karadavi) |
+| **SMXM** | Digital marketing and growth systems | [Crunchbase](https://www.crunchbase.com/organization/smxm) |
+| **[SMMly](https://smmly.co)** | A platform for social media marketing | [Crunchbase](https://www.crunchbase.com/organization/smmly) |
 
-Growth intelligence for creators.
-
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/network.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/network.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> <a href="https://github.com/aruntito/karadavi">KARADAVI</a>
-
-A connected knowledge platform for exploring the world.
-
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/megaphone.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/megaphone.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> <a href="https://github.com/aruntito/smxm">SMXM</a>
-
-Digital marketing and growth systems.
-
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/share-2.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/share-2.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> <a href="https://github.com/aruntito/smmly">SMMLY</a>
-
-A platform for social media marketing.
-
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/briefcase-business.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> <a href="https://github.com/aruntito/titora">TITORA</a>
-
-A home for business and technology ventures.
-
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/ice-cream-cone.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/ice-cream-cone.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> <a href="https://github.com/aruntito/creamery">Tito’s Creamery</a>
-
-A food and beverage venture.
+Outside TITORA, I am continuing and rebranding **Tito's Creamery**, my family's ice-cream business.
 
 ---
 
-## Most used languages
+## Public work
+
+- **[enterKARADAVI](https://github.com/aruntito/enterkaradavi)** — public research and architecture for KARADAVI: machine trust, perception, and semantic authority infrastructure.
+- **[DOOB public architecture](https://github.com/aruntito/doob-public-architecture)** — distributed infrastructure architecture and orchestration systems.
+- **[MUSIC](https://github.com/aruntito/MUSIC)** — a local music library organizer for macOS, written in Python.
+
+---
+
+## Building with
+
+HTML · JavaScript · TypeScript · PHP · Python
 
 <p align="center">
   <img src="./assets/language-summary.svg" width="100%" alt="Most used languages: HTML, JavaScript, PHP, TypeScript, Python, and Other" />
@@ -54,17 +46,9 @@ A food and beverage venture.
 
 ---
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/at-sign.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/at-sign.svg?color=%23000000" width="18" height="18" alt="" align="absmiddle"></picture> Connect with me
+## Connect
 
-<p align="center">
-  <a href="https://aruntito.com" title="Website"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/globe.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/globe.svg?color=%23000000" width="24" height="24" alt="Website" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/arundharavath" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/linkedin.svg?color=%23FFFFFF"><img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%23000000" width="24" height="24" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/arun.tito" title="Instagram"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/instagram.svg?color=%23FFFFFF"><img src="https://api.iconify.design/simple-icons/instagram.svg?color=%23000000" width="24" height="24" alt="Instagram" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/aruntito" title="X"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/x.svg?color=%23FFFFFF"><img src="https://api.iconify.design/simple-icons/x.svg?color=%23000000" width="24" height="24" alt="X" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@aruntito" title="YouTube"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/youtube.svg?color=%23FFFFFF"><img src="https://api.iconify.design/simple-icons/youtube.svg?color=%23000000" width="24" height="24" alt="YouTube" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://orcid.org/0009-0002-9335-8812" title="ORCID"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/orcid.svg?color=%23FFFFFF"><img src="https://api.iconify.design/simple-icons/orcid.svg?color=%23000000" width="24" height="24" alt="ORCID" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:hey@aruntito.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/mail.svg?color=%23FFFFFF"><img src="https://api.iconify.design/lucide/mail.svg?color=%23000000" width="24" height="24" alt="Email" /></picture></a>
-</p>
+[Website](https://aruntito.com) · [LinkedIn](https://www.linkedin.com/in/arundharavath) · [Instagram](https://www.instagram.com/arun.tito) · [X](https://x.com/aruntito) · [YouTube](https://www.youtube.com/@aruntito) · [Crunchbase](https://www.crunchbase.com/person/arun-dharavath) · [ORCID](https://orcid.org/0009-0002-9335-8812) · [hey@aruntito.com](mailto:hey@aruntito.com)
 
 ---
 
@@ -73,14 +57,3 @@ A food and beverage venture.
 *Thoughtfully made. Purposefully built.*
 
 </div>
-
----
-
-## Crunchbase
-
-- [Arun Tito — Founder profile](https://www.crunchbase.com/person/arun-dharavath)
-- [TITORA](https://www.crunchbase.com/organization/titora)
-- [SMMly](https://www.crunchbase.com/organization/smmly)
-- [KARADAVI](https://www.crunchbase.com/organization/karadavi)
-- [DOOB](https://www.crunchbase.com/organization/doob)
-- [SMXM](https://www.crunchbase.com/organization/smxm)
