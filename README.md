@@ -42,6 +42,12 @@ TypeScript · JavaScript · PHP · Python · HTML · CSS
 
 Product engineering across web applications, APIs, automation, AI workflows, and digital infrastructure. Most venture code is private; public repositories include research, architecture, experiments, and open-source agent skills.
 
+<p align="center">
+  <img src="./assets/language-summary.svg" width="100%" alt="Code languages by bytes: Python 27.9%, HTML 19.2%, Blade 15.0%, TypeScript 11.6%, CSS 11.4%, Kotlin 5.7%, PHP 5.2%, JavaScript 2.5%, Other 1.6%" />
+</p>
+
+<sub>Real stats, 17 Dec 2026: GitHub language bytes across 37 public non-fork, non-skill repositories (1,098,624 bytes). Forks, the 100 Markdown skills repositories, documentation, and private repositories are excluded, so this shows public code only, not private venture code.</sub>
+
 ---
 
 ## Connect
