@@ -38,11 +38,9 @@ Outside TITORA, I am continuing and rebranding **Tito's Creamery**, my family's 
 
 ## Building with
 
-HTML · JavaScript · TypeScript · PHP · Python
+TypeScript · JavaScript · PHP · Python · HTML · CSS
 
-<p align="center">
-  <img src="./assets/language-summary.svg" width="100%" alt="Most used languages: HTML, JavaScript, PHP, TypeScript, Python, and Other" />
-</p>
+Product engineering across web applications, APIs, automation, AI workflows, and digital infrastructure. Most venture code is private; public repositories include research, architecture, experiments, and open-source agent skills.
 
 ---
 
