@@ -43,10 +43,10 @@ TypeScript · JavaScript · PHP · Python · HTML · CSS
 Product engineering across web applications, APIs, automation, AI workflows, and digital infrastructure. Most venture code is private; public repositories include research, architecture, experiments, and open-source agent skills.
 
 <p align="center">
-  <img src="./assets/language-summary.svg" width="100%" alt="Public code by language: Python 27.9%, HTML 19.2%, Blade 15.0%, TypeScript 11.5%, CSS 11.4%, Kotlin 5.7%, PHP 5.2%, JavaScript 2.5%, Other 1.6%" />
+  <img src="./assets/language-summary.svg" width="100%" alt="Code by language: HTML 25.0%, JavaScript 22.4%, TypeScript 20.7%, PHP 18.7%, Python 8.5%, CSS 2.4%, Shell 0.8%, PLpgSQL 0.7%, Other 0.8%" />
 </p>
 
-<sub>Code only, 31 Dec 2026: 1,098,685 language bytes across 13 public repositories. Text, documentation, and private venture code are not included.</sub>
+<sub>Code only, 31 Dec 2026: 55,435,562 language bytes across 30 public and private repositories. Text and documentation are not included.</sub>
 
 ---
 
