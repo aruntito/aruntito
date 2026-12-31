@@ -152,6 +152,8 @@ flagged_names = {"mailflare", "priv", "mynew", "buzzed-clone", "smm-gg-clone"}
 flagged_bytes = sum(
     repo["total_bytes"] for repo in per_repo if repo["name"] in flagged_names
 )
+public_bytes = sum(repo["total_bytes"] for repo in per_repo if not repo["private"])
+private_bytes = total_bytes - public_bytes
 language_detail = ", ".join(f"{name} {amount}" for name, amount in ranked)
 
 bar_x, bar_y, bar_w, bar_h = 12, 42, 656, 8
@@ -176,10 +178,10 @@ for index, (language, _, percentage, color) in enumerate(entries):
         f'<tspan class="percentage">{percentage:.1f}%</tspan></text>'
     )
 
-height = 142 if len(entries) <= 9 else 182
+height = 102 + 40 * ((len(entries) + 2) // 3)
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" viewBox="0 0 680 {height}" role="img" aria-labelledby="title">
 <title id="title">Code by language across {repo_count} public and private repositories</title>
-<desc>Total code bytes {total_bytes}; public repositories {public_count}; private repositories {private_count}; imported/clone group bytes {flagged_bytes}; languages {language_detail}</desc>
+<desc>Total code bytes {total_bytes}; public repositories {public_count}; private repositories {private_count}; imported/clone group bytes {flagged_bytes}; public bytes {public_bytes}; private bytes {private_bytes}; languages {language_detail}</desc>
 <style>
   .count {{ font: 600 24px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }}
   .label {{ font: 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }}
