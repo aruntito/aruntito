@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="142" viewBox="0 0 680 142" role="img" aria-labelledby="title">
-<title id="title">Programming language distribution across 167 owned repositories</title>
+<title id="title">Public code by language across 13 repositories, text and documentation excluded</title>
 <style>
   .count { font: 600 24px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }
-  .label { font: 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }
+  .label { font: 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #42464D; }
   .percentage { fill: #777D86; }
   @media (prefers-color-scheme: dark) {
     .count, .label { fill: #D0D4DA; }
     .percentage { fill: #9299A3; }
   }
 </style>
-<text x="12" y="23" class="count">Across 167 repositories</text>
+<text x="12" y="23" class="count">Public code across 13 repositories</text>
 <defs><clipPath id="barClip"><rect x="12" y="42" width="656" height="8" rx="4"/></clipPath></defs>
-<g clip-path="url(#barClip)"><rect x="12.00" y="42" width="7.21" height="8" fill="#D6B94C"/><rect x="19.21" y="42" width="6.63" height="8" fill="#4D8A83"/><rect x="25.84" y="42" width="5.40" height="8" fill="#C87958"/><rect x="31.24" y="42" width="8.94" height="8" fill="#8176B5"/><rect x="40.18" y="42" width="3.29" height="8" fill="#3977B8"/><rect x="43.46" y="42" width="624.54" height="8" fill="#9AA1AA"/></g>
-<circle cx="20" cy="76" r="4" fill="#D6B94C"/><text x="34" y="82" class="label">HTML <tspan class="percentage">1.1%</tspan></text><circle cx="240" cy="76" r="4" fill="#4D8A83"/><text x="254" y="82" class="label">JavaScript <tspan class="percentage">1.0%</tspan></text><circle cx="460" cy="76" r="4" fill="#C87958"/><text x="474" y="82" class="label">PHP <tspan class="percentage">0.8%</tspan></text><circle cx="20" cy="116" r="4" fill="#8176B5"/><text x="34" y="122" class="label">TypeScript <tspan class="percentage">1.4%</tspan></text><circle cx="240" cy="116" r="4" fill="#3977B8"/><text x="254" y="122" class="label">Python <tspan class="percentage">0.5%</tspan></text><circle cx="460" cy="116" r="4" fill="#9AA1AA"/><text x="474" y="122" class="label">Other <tspan class="percentage">95.2%</tspan></text>
+<g clip-path="url(#barClip)"><rect x="12.00" y="42" width="182.91" height="8" fill="#3977B8"/><rect x="194.91" y="42" width="125.75" height="8" fill="#D6B94C"/><rect x="320.67" y="42" width="98.52" height="8" fill="#C87958"/><rect x="419.18" y="42" width="75.77" height="8" fill="#8176B5"/><rect x="494.95" y="42" width="74.78" height="8" fill="#4D8A83"/><rect x="569.73" y="42" width="37.51" height="8" fill="#9A6BA8"/><rect x="607.24" y="42" width="33.81" height="8" fill="#6B7FA3"/><rect x="641.04" y="42" width="16.69" height="8" fill="#B8A13E"/><rect x="657.73" y="42" width="10.27" height="8" fill="#9AA1AA"/></g>
+<circle cx="20" cy="70" r="4" fill="#3977B8"/><text x="34" y="76" class="label">Python <tspan class="percentage">27.9%</tspan></text><circle cx="240" cy="70" r="4" fill="#D6B94C"/><text x="254" y="76" class="label">HTML <tspan class="percentage">19.2%</tspan></text><circle cx="460" cy="70" r="4" fill="#C87958"/><text x="474" y="76" class="label">Blade <tspan class="percentage">15.0%</tspan></text><circle cx="20" cy="98" r="4" fill="#8176B5"/><text x="34" y="104" class="label">TypeScript <tspan class="percentage">11.5%</tspan></text><circle cx="240" cy="98" r="4" fill="#4D8A83"/><text x="254" y="104" class="label">CSS <tspan class="percentage">11.4%</tspan></text><circle cx="460" cy="98" r="4" fill="#9A6BA8"/><text x="474" y="104" class="label">Kotlin <tspan class="percentage">5.7%</tspan></text><circle cx="20" cy="126" r="4" fill="#6B7FA3"/><text x="34" y="132" class="label">PHP <tspan class="percentage">5.2%</tspan></text><circle cx="240" cy="126" r="4" fill="#B8A13E"/><text x="254" y="132" class="label">JavaScript <tspan class="percentage">2.5%</tspan></text><circle cx="460" cy="126" r="4" fill="#9AA1AA"/><text x="474" y="132" class="label">Other <tspan class="percentage">1.6%</tspan></text>
 </svg>
