@@ -178,7 +178,7 @@ for index, (language, _, percentage, color) in enumerate(entries):
         f'<tspan class="percentage">{percentage:.1f}%</tspan></text>'
     )
 
-height = 102 + 40 * ((len(entries) + 2) // 3)
+height = 62 + 40 * ((len(entries) + 2) // 3)
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" viewBox="0 0 680 {height}" role="img" aria-labelledby="title">
 <title id="title">Code by language across {repo_count} public and private repositories</title>
 <desc>Total code bytes {total_bytes}; public repositories {public_count}; private repositories {private_count}; imported/clone group bytes {flagged_bytes}; public bytes {public_bytes}; private bytes {private_bytes}; languages {language_detail}</desc>
